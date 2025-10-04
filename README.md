@@ -34,3 +34,25 @@ You can check out [the Next.js GitHub repository](https://github.com/vercel/next
 The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
 
 Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+
+
+## Installing packages and dependencies 
+pnpm create next-app@latest todo-app \
+  --typescript \
+  --tailwind \
+  --eslint \
+  --app \
+  --src-dir \
+  --import-alias "@/*" \
+  --use-pnpm
+pnpm add @supabase/supabase-js @supabase/ssr
+pnpm add @tanstack/react-query @tanstack/react-table @tanstack/react-query-devtools
+pnpm add zustand
+pnpm add class-variance-authority clsx tailwind-merge
+pnpm add lucide-react
+pnpm add @radix-ui/react-dropdown-menu @radix-ui/react-dialog @radix-ui/react-checkbox @radix-ui/react-label @radix-ui/react-select @radix-ui/react-separator @radix-ui/react-slot @radix-ui/react-toast @radix-ui/react-tooltip @radix-ui/react-avatar @radix-ui/react-popover
+pnpm add react-hook-form @hookform/resolvers zod
+pnpm add -D @types/node
+pnpm add -D eslint-config-prettier prettier
+pnpm add -D vitest @vitejs/plugin-react jsdom @testing-library/react @testing-library/jest-dom
+pnpm dlx shadcn-ui@latest init -d
